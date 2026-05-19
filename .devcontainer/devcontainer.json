@@ -1,0 +1,23 @@
+{
+  "name": "Ubuntu + Mi App",
+  
+  // Apunta al Dockerfile que está en la misma carpeta
+  "build": {
+    "dockerfile": "Dockerfile"
+  },
+
+  // Configura las extensiones de tu editor dentro del contenedor
+  "customizations": {
+    "vscode": {
+      "extensions": [
+        "dbaeumer.vscode-eslint"
+      ]
+    }
+  },
+
+  // Mapea los puertos que usa tu app
+  "forwardPorts": [3000],
+
+  // Comando que se ejecuta AUTOMÁTICAMENTE dentro del contenedor tras ser construido
+  "postCreateCommand": "npm install"
+}
